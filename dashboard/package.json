@@ -12,7 +12,7 @@
     "e2e:headed": "playwright test --headed"
   },
   "dependencies": {
-    "@dagrejs/dagre": "^2.0.4",
+    "@dagrejs/dagre": "^3.0.0",
     "@phosphor-icons/react": "^2.1.10",
     "@radix-ui/react-slot": "^1.2.4",
     "@react-sigma/core": "^5.0.6",
