@@ -1,0 +1,47 @@
+# xsneural-memory-mcp
+
+Persistent memory for AI agents — 63 MCP tools, spreading activation recall, neuroscience-inspired consolidation.
+
+## Install
+
+```bash
+pip install xsneural-memory
+```
+
+## Run as MCP server
+
+```bash
+npx xsneural-memory-mcp
+```
+
+## Configure in Claude Code
+
+Add to your `.mcp.json`:
+
+```json
+{
+  "mcpServers": {
+    "xsneural-memory": {
+      "command": "xsnmem-mcp",
+      "args": []
+    }
+  }
+}
+```
+
+## Features
+
+- **63 MCP tools** — remember, recall, consolidate, review, visualize, and more
+- **Spreading activation recall** — graph traversal, not vector similarity RAG
+- **10 neuroscience algorithms** — Hebbian learning, hippocampal replay, lateral inhibition
+- **Tiered memory** — HOT/WARM/COLD with auto-tier promotion
+- **3 storage backends** — SQLite, PostgreSQL, InfinityDB (Pro)
+- **Cloud sync** — Cloudflare Workers hub with encryption
+- **7400+ tests**, Python 3.11+, MIT licensed
+
+## Links
+
+- [Documentation](https://xsneuralmemory.theio.vn)
+- [GitHub](https://github.com/Ngocrongvat/xsneural-memory)
+- [PyPI](https://pypi.org/project/xsneural-memory/)
+- [Get Pro](https://xsneuralmemory.theio.vn/landing/pro-landing.html)

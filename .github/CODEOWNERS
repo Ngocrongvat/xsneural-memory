@@ -1,0 +1,8 @@
+# Default owners for everything in the repo
+* @xsneural-memory/maintainers
+
+# Core engine requires extra review
+/src/xsneural_memory/engine/ @xsneural-memory/core-team
+
+# API changes require extra review
+/src/xsneural_memory/server/ @xsneural-memory/api-team

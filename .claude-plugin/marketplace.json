@@ -1,0 +1,43 @@
+{
+  "name": "xsneural-memory",
+  "displayName": "XsNeural Memory",
+  "owner": {
+    "name": "XsNeuralMemory Contributors",
+    "email": ""
+  },
+  "metadata": {
+    "description": "Reflex-based memory system for AI agents. Stores experiences as interconnected neurons, recalls through spreading activation — not search.",
+    "version": "4.58.0"
+  },
+  "plugins": [
+    {
+      "name": "xsneural-memory",
+      "displayName": "XsNeural Memory",
+      "source": {
+        "source": "github",
+        "repo": "Ngocrongvat/xsneural-memory"
+      },
+      "description": "Reflex-based memory system for AI agents — stores experiences as interconnected neurons and recalls them through spreading activation, mimicking how the human brain works.",
+      "version": "4.58.0",
+      "author": {
+        "name": "XsNeuralMemory Contributors"
+      },
+      "homepage": "https://github.com/Ngocrongvat/xsneural-memory",
+      "repository": "https://github.com/Ngocrongvat/xsneural-memory",
+      "license": "MIT",
+      "keywords": [
+        "memory",
+        "neural",
+        "mcp",
+        "agents",
+        "ai",
+        "graph",
+        "recall",
+        "llm",
+        "persistence",
+        "associative"
+      ],
+      "category": "productivity"
+    }
+  ]
+}
